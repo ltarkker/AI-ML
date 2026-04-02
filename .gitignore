@@ -1,0 +1,29 @@
+# Environment / Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Output files
+resultado_extracao_*.json
+*.json
+
+# Documents (PDFs)
+*.pdf
+*.PDF
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
